@@ -1,5 +1,7 @@
-# PROPOSTA DE SISTEMA
-## Desenvolver um sistema de agendamento de horário com manicure 
+Trabalho desenvolvido no curso Técnico de Informática para Internet do Instituto Federal Sul-rio-grandense, campus Santana do Livramento/RS, na disciplina de Desenvolvimento de Aplicações para Web II, 4º semestre.
+
+A proposta é desenvolver um sistema de agendamento de horário com manicure, com as seguintes funcionalidades: 
+
 ### Área de prestadoras de serviço
 Onde as manicures podem fazer seu cadastro com endereço, contatos e disponibilidades de horários;
 Histórico de serviços prestados. 
